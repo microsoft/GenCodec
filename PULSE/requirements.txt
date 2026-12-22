@@ -4,7 +4,7 @@
 torch==2.5.0
 torchvision==0.20.0
 numpy==2.3.3
-Pillow==11.3.0
+Pillow==12.3.0
 PyYAML==6.0.3
 tqdm==4.67.1
 lpips==0.1.4
