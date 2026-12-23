@@ -1,4 +1,4 @@
-lightning==2.5.0.post0
+lightning==2.6.6
 omegaconf==2.3.0
 torch==2.5.0
 diffusers==0.30.0
