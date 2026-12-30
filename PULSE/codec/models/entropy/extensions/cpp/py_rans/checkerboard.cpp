@@ -10,7 +10,8 @@
 #include <stdexcept>
 #include <string>
 
-#if defined(__x86_64__) || defined(_M_X64)
+#if (defined(__x86_64__) || defined(_M_X64)) \
+    && (defined(__GNUC__) || defined(__clang__))
 #include <immintrin.h>
 #define PULSE_CHECKERBOARD_X86_64 1
 #else
