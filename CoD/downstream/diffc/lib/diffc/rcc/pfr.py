@@ -1,8 +1,10 @@
+from pathlib import Path
+
 import cupy as cp
 import numpy as np
 
 # Load the CUDA module
-cuda_code = open("diffc/lib/diffc/rcc/cuda_kernels.cu", "r").read()
+cuda_code = Path(__file__).with_name("cuda_kernels.cu").read_text()
 cuda_module = cp.RawModule(code=cuda_code)
 
 # Get the kernel functions
